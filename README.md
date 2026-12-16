@@ -1,4 +1,4 @@
-# SpeakerRAG
+# SpeakerRAGent
 
 **A voice-anchored memory layer for LLMs.** SpeakerRAG recognises *who* is speaking from the sound of their voice, remembers what each person has said, and hands an LLM a structured **fact sheet** so it can answer questions about people, conversations and their emotions without any login, name or transcript from the user.
 
